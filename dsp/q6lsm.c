@@ -2,6 +2,14 @@
 /*
  * Copyright (c) 2013-2020, Linux Foundation. All rights reserved.
  */
+
+/* Suppress -Waddress-of-packed-member for new toolchain update.
+ * Bug: http://b/33566695
+ */
+#if __clang_major__ >= 4
+#pragma clang diagnostic ignored "-Waddress-of-packed-member"
+#endif
+
 #include <linux/fs.h>
 #include <linux/mutex.h>
 #include <linux/wait.h>
