@@ -1,0 +1,10 @@
+//###############################################################################
+// @file vendor/qcom/opensource/audio-kernel/include/uapi/Android.bp
+// @brief Makefile for generating audio kernel header library.
+//###############################################################################
+
+cc_library_headers {
+    name: "audio_kernel_headers",
+    vendor: true,
+    export_include_dirs: ["."],
+}
