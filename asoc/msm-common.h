@@ -45,6 +45,9 @@ struct msm_asoc_mach_data {
 	int wcd_disabled;
 	int (*get_wsa_dev_num)(struct snd_soc_component*);
 	struct afe_cps_hw_intf_cfg cps_config;
+//#ifdef CONFIG_T2M_SND_HAC
+    struct device_node *hac_pa_gpio_p;
+//#endif
 };
 
 int msm_lpass_audio_hw_vote_req(struct snd_pcm_substream *substream, bool enable);
