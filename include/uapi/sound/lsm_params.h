@@ -1,6 +1,12 @@
 #ifndef _UAPI_LSM_PARAMS_H__
 #define _UAPI_LSM_PARAMS_H__
 
+#ifndef __KERNEL__
+#ifndef __user
+#define __user
+#endif
+#endif
+
 #define LSM_POLLING_ENABLE_SUPPORT
 #define LSM_EVENT_TIMESTAMP_MODE_SUPPORT
 
