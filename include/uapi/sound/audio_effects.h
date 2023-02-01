@@ -1,6 +1,12 @@
 #ifndef _AUDIO_EFFECTS_H
 #define _AUDIO_EFFECTS_H
 
+#ifndef __KERNEL__
+#ifndef __packed
+#define __packed __attribute__((packed))
+#endif
+#endif
+
 /** AUDIO EFFECTS **/
 
 

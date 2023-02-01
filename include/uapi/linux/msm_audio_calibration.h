@@ -4,6 +4,12 @@
 #include <linux/types.h>
 #include <linux/ioctl.h>
 
+#ifndef __KERNEL__
+#ifndef __packed
+#define __packed __attribute__((packed))
+#endif
+#endif
+
 #define CAL_IOCTL_MAGIC 'a'
 
 #define AUDIO_ALLOCATE_CALIBRATION	_IOWR(CAL_IOCTL_MAGIC, \
